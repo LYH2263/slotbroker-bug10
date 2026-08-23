@@ -8,9 +8,6 @@ func (b *Broker) Close() error {
 		return nil
 	}
 	b.closed = true
-	defer func() {
-		b.closed = false
-	}()
 	if b.auditor != nil {
 		_ = b.auditor.Close()
 	}
