@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <title>资源槽位经纪</title>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+  <header><h1>资源槽位租赁经纪</h1></header>
+  <main>
+    <section id="health"></section>
+    <section>
+      <h2>申请槽位</h2>
+      <input id="holder" placeholder="持有者 ID"/>
+      <input id="pool" value="default" placeholder="池名"/>
+      <input id="priority" type="number" value="0" placeholder="优先级"/>
+      <button id="acquire">申请</button>
+      <pre id="acquire-out"></pre>
+    </section>
+    <section>
+      <h2>续租 / 释放</h2>
+      <input id="lease-id" placeholder="租约 ID"/>
+      <button id="renew">续租</button>
+      <button id="release">释放</button>
+      <pre id="lease-out"></pre>
+    </section>
+    <section>
+      <h2>池与队列</h2>
+      <button id="refresh">刷新</button>
+      <pre id="pools"></pre>
+      <pre id="wait"></pre>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

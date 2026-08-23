@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; margin: 1rem 2rem; background: #0f1419; color: #e7ecf3; }
+header h1 { margin-bottom: 0.5rem; color: #7dd3fc; }
+section { background: #1a2332; border: 1px solid #2d3a4f; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+input { display: block; width: 100%; max-width: 24rem; margin: 0.4rem 0; padding: 0.4rem; background: #0f1419; color: #e7ecf3; border: 1px solid #3d4f66; }
+button { margin: 0.4rem 0.4rem 0.4rem 0; padding: 0.4rem 0.8rem; cursor: pointer; background: #0ea5e9; border: 0; border-radius: 4px; color: #fff; }
+pre { background: #0b1018; padding: 0.6rem; overflow: auto; font-size: 0.9rem; }
+#health { font-weight: 600; }
